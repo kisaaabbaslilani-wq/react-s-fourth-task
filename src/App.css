@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  background: #f9fafb;
+  color: #111827;
+}
+
+/* ===== NAVBAR ===== */
+
+.nav-Link {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 14px 24px;
+}
+
+.nav-ul {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #374151;
+  font-size: 15px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  background: #f3f4f6;
+}
+
+.nav-link.active {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* ===== PAGE WRAPPER ===== */
+
+.page {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+/* ===== HEADINGS ===== */
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* ===== USER CARD ===== */
+
+.user-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.user-card p {
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* ===== LINK BUTTON ===== */
+
+.user-card a {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.user-card a:hover {
+  text-decoration: underline;
+}
+
+/* ===== STATUS TEXT ===== */
+
+.status {
+  text-align: center;
+  margin-top: 40px;
+  color: #6b7280;
+}
