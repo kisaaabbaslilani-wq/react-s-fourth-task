@@ -1,23 +1,25 @@
-import { NavLink } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
-    <nav className="nav-Link" aria-label="Main">
-      <ul className="nav-ul">
+    <nav className="navbar">
 
-        <li>
-          <NavLink to="/" end className="nav-link">
-            Home
-          </NavLink>
-        </li>
+      <h2 className="logo">
+        KisaAuth 
+      </h2>
 
-        <li>
-          <NavLink to="/users" className="nav-link">
-            Users
-          </NavLink>
-        </li>
+      <div className="nav-links">
 
-      </ul>
+        <Link to="/signup">
+          Signup
+        </Link>
+
+        <Link to="/login">
+          Login
+        </Link>
+
+      </div>
+
     </nav>
   );
 }

@@ -1,19 +1,38 @@
 import { Routes, Route } from "react-router-dom";
 
-import Home from "./Home";
-import Users from "./Users";
-import UserDetails from "./UserDetails";
+import Signup from "./Signup";
+import Login from "./Login";
+import Dashboard from "./dashboard";
 import ErrorPage from "./ErrorPage";
+import ProtectedRoute from "./ProtectedRoute";
 
 function AppRoutes() {
   return (
     <Routes>
 
-      <Route path="/" element={<Home />} />
-      <Route path="/users" element={<Users />} />
-      <Route path="/users/:id" element={<UserDetails />} />
+      <Route
+        path="/signup"
+        element={<Signup />}
+      />
 
-      <Route path="*" element={<ErrorPage />} />
+      <Route
+        path="/login"
+        element={<Login />}
+      />
+
+      <Route
+        path="/dashboard"
+        element={
+          <ProtectedRoute>
+            <Dashboard />
+          </ProtectedRoute>
+        }
+      />
+
+      <Route
+        path="*"
+        element={<ErrorPage />}
+      />
 
     </Routes>
   );
