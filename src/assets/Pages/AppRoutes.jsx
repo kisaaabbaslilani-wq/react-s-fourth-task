@@ -5,6 +5,10 @@ import Login from "./Login";
 import Dashboard from "./dashboard";
 import ErrorPage from "./ErrorPage";
 import ProtectedRoute from "./ProtectedRoute";
+import CreateBlog from "./CreateBlog";
+import EditBlog from "./EditBlog";
+import Home from "./home";
+
 
 function AppRoutes() {
   return (
@@ -16,10 +20,20 @@ function AppRoutes() {
       />
 
       <Route
+        path="/Home"
+        element={<Home />}
+      />
+      <Route
         path="/login"
         element={<Login />}
       />
+        <Route
+        path="*"
+        element={<ErrorPage />}
+      />
+      <Route path="/CreateBlog" element={<CreateBlog />} />
 
+      <Route path="/edit/:id" element={<EditBlog />} />
       <Route
         path="/dashboard"
         element={
@@ -29,10 +43,6 @@ function AppRoutes() {
         }
       />
 
-      <Route
-        path="*"
-        element={<ErrorPage />}
-      />
 
     </Routes>
   );

@@ -1,5 +1,5 @@
 import { initializeApp } from "firebase/app";
-
+import { getFirestore } from "firebase/firestore";
 import {
   getAuth,
   GoogleAuthProvider,
@@ -30,3 +30,6 @@ export const googleProvider =
 // GitHub Provider
 export const githubProvider =
   new GithubAuthProvider();
+
+export const db = getFirestore(app);
+export {app};

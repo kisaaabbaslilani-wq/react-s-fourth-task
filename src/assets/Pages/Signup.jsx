@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { createUserWithEmailAndPassword } from "firebase/auth";
-import { auth } from "./firebase.config";
+import { auth } from "./Firebase.config";
 function Signup() {
 
   const [email, setEmail] = useState("");

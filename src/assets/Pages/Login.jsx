@@ -9,7 +9,7 @@ import {
   auth,
   googleProvider,
   githubProvider,
-} from "./firebase.config";
+} from "./Firebase.config";
 
 import { useNavigate } from "react-router-dom";
 
